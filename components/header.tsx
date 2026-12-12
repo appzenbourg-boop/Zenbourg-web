@@ -42,8 +42,9 @@ export default function Header() {
         <nav className="flex items-center justify-between" aria-label="Global">
           {/* Logo */}
           <div className="flex items-center flex-shrink-0">
-            <Link href="/" className="font-bold text-xl sm:text-2xl text-black dark:text-white">
-              Zenbourg
+            <Link href="/" className="flex items-center gap-2 font-extrabold text-xl sm:text-2xl tracking-tight text-black dark:text-white" aria-label="Zenbourg home">
+              <img src="/zenbourg-icon.png" alt="" width={32} height={32} className="h-8 w-8 rounded-lg" />
+              <span>zen<span className="text-[#b8a6ff]">bourg</span></span>
             </Link>
           </div>
 

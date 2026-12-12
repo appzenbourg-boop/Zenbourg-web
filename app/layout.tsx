@@ -18,6 +18,8 @@ export const metadata: Metadata = {
   title: "Zenbourg - Premium Business Services",
   description: "Professional web development, design, and digital marketing services",
   generator: "v0.dev",
+  openGraph: { images: ["/zenbourg-logo.png"] },
+  twitter: { card: "summary", images: ["/zenbourg-logo.png"] },
 }
 
 export default function RootLayout({
